@@ -14,5 +14,3 @@ My dream is to reenvision computing from the ground up, making it as programmer-
 * An ISA should properly specify access to all common hardware periphery (what the x86 BIOS did, but for network, GPU, sound, disk, microphone, camera, mouse, keyboard), and drivers should not need to exist except for exotic/non-standard functionality or uncommon device types. A kernel for such an ISA should thus also be a reasonably small project maintainable by a single person.
 * Programs should ship as source archives and should be compiled on the user machine at launch, at 1M LOC/s.
 * Software should be eternal.
-
-I'm a virgin (29) and NOT looking for a wife (the previous offer is no longer valid). Sorry!
