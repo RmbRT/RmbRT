@@ -1,9 +1,6 @@
 ![Sneed's_feed_and_seed](https://user-images.githubusercontent.com/12518378/157051506-1efba280-c850-4aec-8332-63ec8b9f46c1.png)
 > The sign is a subtle joke. The shop is called "Sneed's Feed & Seed", where feed and seed both end in the sound "-eed", thus rhyming with the name of the owner, Sneed. The sign says that the shop was "Formerly Chuck's", implying that when Chuck owned the shop, it was called "Chuck's".
 
-<img width="426" height="97" alt="image" src="https://github.com/user-attachments/assets/99797c4b-4694-4381-8ce4-1af81c104571" />
-
-
 ---
 
 I am a performance-wing extremist and a great machine-oriented programming enthusiast, and I believe in *the right thing* (as opposed to the subversive *worse is better*).
